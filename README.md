@@ -1,35 +1,7 @@
-# The 501 FC Website
+# The 501 FC Website — Flat GitHub Upload Version
 
-Static website package for **The 501 Football Club**.
+This version is intentionally flattened so every file can be uploaded from an Android phone without GitHub losing folder structure.
 
-## What is included
-- Original selected **Option 2** logo
-- AI-generated youth soccer photography
-- Home, Mission, Programs, Scholarships & Cleats, Sponsors, Register, and Contact pages
-- Registration page with parent info, player info, birthday, age, preferred division, emergency contact, and support-needs fields
-- GitHub Pages friendly static site
+Upload every extracted file directly to the repository root. `index.html`, `style.css`, `site.js`, `logo-501.png`, and all photos should appear together in the main file list.
 
-## Upload steps
-1. Unzip this folder.
-2. Create a GitHub repository.
-3. Upload the files **inside** this folder (not the ZIP itself).
-4. Make sure `index.html` is at the top level of the repository.
-5. In GitHub go to **Settings → Pages**.
-6. Under **Build and deployment**, choose **Deploy from a branch**.
-7. Select `main` and `/(root)`.
-8. Save.
-
-## Form note
-The registration form is currently a design/demo form. It shows a success message on submit, but it is **not yet connected** to email or a backend.
-
-Later you can connect it to services like:
-- Formspree
-- Web3Forms
-- Google Forms / Sheets workflow
-- Jotform
-- A custom backend or CRM
-
-## Placeholder items to replace later
-- `info@the501fc.org`
-- `your-github-username` in `robots.txt` and `sitemap.xml`
-- Any future domain name or social links
+The registration form is currently a visual/demo form and will be connected to email or another form service later.
